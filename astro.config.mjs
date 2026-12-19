@@ -18,8 +18,10 @@ export default defineConfig({
   },
 
   vite: {
-    css: {
-      devSourcemap: true,
+    dev: {
+      sourcemap: {
+        css: true,
+      },
     },
     resolve: {
       alias: {
